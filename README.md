@@ -405,6 +405,7 @@ Each problem folder contains:
 ## Graph Theory
 |  |
 | ------- |
+| [2076-process-restricted-friend-requests](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2076-process-restricted-friend-requests) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
@@ -418,6 +419,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2076-process-restricted-friend-requests) |
 ## Ternary Search
 |  |
 | ------- |
