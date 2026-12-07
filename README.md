@@ -223,6 +223,7 @@ Each problem folder contains:
 ## Dynamic Programming
 |  |
 | ------- |
+| [0010-regular-expression-matching](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0022-generate-parentheses](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0022-generate-parentheses) |
 | [0070-climbing-stairs](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -249,6 +250,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0010-regular-expression-matching](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0022-generate-parentheses) |
@@ -339,6 +341,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0002-add-two-numbers) |
+| [0010-regular-expression-matching](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0021-merge-two-sorted-lists](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0021-merge-two-sorted-lists) |
 ## Binary Indexed Tree
 |  |
