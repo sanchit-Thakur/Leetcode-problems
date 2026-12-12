@@ -147,6 +147,7 @@ Each problem folder contains:
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3665-twisted-mirror-path-count](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3665-twisted-mirror-path-count) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search
 |  |
@@ -183,6 +184,7 @@ Each problem folder contains:
 | [0070-climbing-stairs](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0070-climbing-stairs) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [3360-stone-removal-game](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3360-stone-removal-game) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Matrix
 |  |
@@ -213,6 +215,7 @@ Each problem folder contains:
 | [1202-smallest-string-with-swaps](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1834-single-threaded-cpu](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1834-single-threaded-cpu) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -281,6 +284,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0680-valid-palindrome-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
 ## Trie
 |  |
