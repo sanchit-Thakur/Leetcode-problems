@@ -293,6 +293,7 @@ Each problem folder contains:
 ## Queue
 |  |
 | ------- |
+| [0232-implement-queue-using-stacks](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
 | [0239-sliding-window-maximum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0239-sliding-window-maximum) |
 | [0387-first-unique-character-in-a-string](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0387-first-unique-character-in-a-string) |
 ## Counting
@@ -329,6 +330,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0146-lru-cache) |
+| [0232-implement-queue-using-stacks](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -405,6 +407,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0020-valid-parentheses) |
+| [0232-implement-queue-using-stacks](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0496-next-greater-element-i) |
 | [1209-remove-all-adjacent-duplicates-in-string-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1209-remove-all-adjacent-duplicates-in-string-ii) |
 | [2390-removing-stars-from-a-string](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2390-removing-stars-from-a-string) |
