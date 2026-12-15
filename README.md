@@ -143,6 +143,7 @@ Each problem folder contains:
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1672-richest-customer-wealth](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1672-richest-customer-wealth) |
 | [1834-single-threaded-cpu](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1834-single-threaded-cpu) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -194,6 +195,7 @@ Each problem folder contains:
 | [0059-spiral-matrix-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [1267-count-servers-that-communicate](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1267-count-servers-that-communicate) |
 | [1672-richest-customer-wealth](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1672-richest-customer-wealth) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3665-twisted-mirror-path-count) |
 ## Simulation
 |  |
@@ -389,6 +391,7 @@ Each problem folder contains:
 | [0129-sum-root-to-leaf-numbers](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0129-sum-root-to-leaf-numbers) |
 | [1202-smallest-string-with-swaps](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Breadth-First Search
 |  |
@@ -397,6 +400,7 @@ Each problem folder contains:
 | [0112-path-sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0112-path-sum) |
 | [1202-smallest-string-with-swaps](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
