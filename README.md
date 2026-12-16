@@ -149,6 +149,7 @@ Each problem folder contains:
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3665-twisted-mirror-path-count](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3665-twisted-mirror-path-count) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Binary Search
 |  |
@@ -233,6 +234,7 @@ Each problem folder contains:
 | [0070-climbing-stairs](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [3665-twisted-mirror-path-count](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3665-twisted-mirror-path-count) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
