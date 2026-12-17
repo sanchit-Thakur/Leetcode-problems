@@ -137,6 +137,7 @@ Each problem folder contains:
 | [0852-peak-index-in-a-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1095-find-in-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1095-find-in-mountain-array) |
 | [1202-smallest-string-with-swaps](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1202-smallest-string-with-swaps) |
 | [1267-count-servers-that-communicate](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1267-count-servers-that-communicate) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -163,6 +164,7 @@ Each problem folder contains:
 | [0744-find-smallest-letter-greater-than-target](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1004-max-consecutive-ones-iii) |
+| [1095-find-in-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1095-find-in-mountain-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Two Pointers
 |  |
@@ -439,6 +441,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0374-guess-number-higher-or-lower) |
+| [1095-find-in-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1095-find-in-mountain-array) |
 ## Union-Find
 |  |
 | ------- |
@@ -449,4 +452,5 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1095-find-in-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1095-find-in-mountain-array) |
 <!---LeetCode Topics End-->
