@@ -187,6 +187,7 @@ Each problem folder contains:
 | [0067-add-binary](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0070-climbing-stairs) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [2235-add-two-integers](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
