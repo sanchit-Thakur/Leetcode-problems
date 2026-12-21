@@ -260,6 +260,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0006-zigzag-conversion](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0006-zigzag-conversion) |
 | [0010-regular-expression-matching](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0010-regular-expression-matching) |
 | [0014-longest-common-prefix](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0020-valid-parentheses](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0020-valid-parentheses) |
