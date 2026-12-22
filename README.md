@@ -114,6 +114,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0001-two-sum) |
+| [0004-median-of-two-sorted-arrays](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0018-4sum) |
@@ -155,6 +156,7 @@ Each problem folder contains:
 ## Binary Search
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0035-search-insert-position) |
 | [0162-find-peak-element](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0162-find-peak-element) |
@@ -428,6 +430,7 @@ Each problem folder contains:
 ## Divide and Conquer
 |  |
 | ------- |
+| [0004-median-of-two-sorted-arrays](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0004-median-of-two-sorted-arrays) |
 | [0190-reverse-bits](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0190-reverse-bits) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 ## Graph Theory
