@@ -188,6 +188,7 @@ Each problem folder contains:
 | [0048-rotate-image](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0048-rotate-image) |
 | [0067-add-binary](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0070-climbing-stairs) |
+| [0319-bulb-switcher](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0319-bulb-switcher) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3360-stone-removal-game) |
@@ -458,4 +459,8 @@ Each problem folder contains:
 | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1095-find-in-mountain-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1095-find-in-mountain-array) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
