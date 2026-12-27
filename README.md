@@ -194,6 +194,7 @@ Each problem folder contains:
 | [3360-stone-removal-game](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3360-stone-removal-game) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3894-traffic-signal-color](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
@@ -212,6 +213,7 @@ Each problem folder contains:
 | [0067-add-binary](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0067-add-binary) |
 | [2390-removing-stars-from-a-string](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2390-removing-stars-from-a-string) |
 | [3360-stone-removal-game](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 ## Sorting
 |  |
 | ------- |
@@ -283,6 +285,7 @@ Each problem folder contains:
 | [2351-first-letter-to-appear-twice](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2390-removing-stars-from-a-string) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
+| [3894-traffic-signal-color](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Prefix Sum
 |  |
