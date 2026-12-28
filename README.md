@@ -148,6 +148,7 @@ Each problem folder contains:
 | [1992-find-all-groups-of-farmland](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
+| [2942-find-words-containing-character](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2942-find-words-containing-character) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
 | [3665-twisted-mirror-path-count](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3665-twisted-mirror-path-count) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -284,6 +285,7 @@ Each problem folder contains:
 | [1446-consecutive-characters](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/1446-consecutive-characters) |
 | [2351-first-letter-to-appear-twice](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
 | [2390-removing-stars-from-a-string](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2390-removing-stars-from-a-string) |
+| [2942-find-words-containing-character](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2942-find-words-containing-character) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3894-traffic-signal-color](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3894-traffic-signal-color) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
