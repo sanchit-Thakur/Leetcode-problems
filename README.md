@@ -125,6 +125,7 @@ Each problem folder contains:
 | [0054-spiral-matrix](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0162-find-peak-element) |
 | [0238-product-of-array-except-self](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0239-sliding-window-maximum) |
@@ -326,6 +327,7 @@ Each problem folder contains:
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0067-add-binary) |
+| [0136-single-number](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0190-reverse-bits) |
 | [0287-find-the-duplicate-number](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0287-find-the-duplicate-number) |
 | [2351-first-letter-to-appear-twice](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/2351-first-letter-to-appear-twice) |
