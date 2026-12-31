@@ -124,6 +124,7 @@ Each problem folder contains:
 | [0049-group-anagrams](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0054-spiral-matrix) |
 | [0059-spiral-matrix-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0059-spiral-matrix-ii) |
+| [0088-merge-sorted-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0162-find-peak-element) |
@@ -177,6 +178,7 @@ Each problem folder contains:
 | ------- |
 | [0015-3sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0018-4sum) |
+| [0088-merge-sorted-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0283-move-zeroes) |
@@ -225,6 +227,7 @@ Each problem folder contains:
 | [0015-3sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0049-group-anagrams) |
+| [0088-merge-sorted-array](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0088-merge-sorted-array) |
 | [0242-valid-anagram](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0451-sort-characters-by-frequency](https://github.com/sanchit-Thakur/Leetcode-problems/tree/master/0451-sort-characters-by-frequency) |
